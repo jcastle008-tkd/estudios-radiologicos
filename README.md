@@ -621,7 +621,17 @@ Estas limitaciones son relevantes para el vocabulario de mamografía:
 
 ## GitHub
 
-Repositorio previsto: **<https://github.com/jcastle008-tkd/transcriptor-mamografico>**.
+Repositorio publicado como **privado**:
+**<https://github.com/jcastle008-tkd/transcriptor-mamografico>**. Puedes cambiar la
+visibilidad desde *Settings → General → Danger Zone* si el proyecto debe ser
+público.
+
+Clonar:
+
+```bash
+git clone https://github.com/jcastle008-tkd/transcriptor-mamografico.git
+cd transcriptor-mamografico
+```
 
 Inicialización y publicación desde cero:
 
