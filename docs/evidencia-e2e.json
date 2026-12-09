@@ -1,0 +1,38 @@
+{
+  "text": "Paciente de 54 años. Se realiza mamografía bilateral de cribado. Se observa un nódulo en el cuadrante superior externo de la mama derecha, con microcalcificaciones agrupadas y distorsión arquitectural. El estudio se clasifica como BI-RADS 4B. Se recomienda biopsia estereotáctica y correlación con ecografía mamaria. Los receptores de estrógeno y progesterona están pendientes, al igual que ER2.",
+  "language": "es",
+  "language_label": "Español",
+  "language_probability": 1.0,
+  "duration_seconds": 32.51,
+  "processing_seconds": 45.08,
+  "model": "small",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 8.66,
+      "text": "Paciente de 54 años. Se realiza mamografía bilateral de cribado. Se observa un nódulo en el"
+    },
+    {
+      "start": 8.66,
+      "end": 14.9,
+      "text": "cuadrante superior externo de la mama derecha, con microcalcificaciones agrupadas y distorsión"
+    },
+    {
+      "start": 14.9,
+      "end": 23.07,
+      "text": "arquitectural. El estudio se clasifica como BI-RADS 4B. Se recomienda biopsia estereotáctica"
+    },
+    {
+      "start": 23.07,
+      "end": 28.96,
+      "text": "y correlación con ecografía mamaria. Los receptores de estrógeno y progesterona"
+    },
+    {
+      "start": 28.96,
+      "end": 31.68,
+      "text": "están pendientes, al igual que ER2."
+    }
+  ],
+  "e2e_elapsed_seconds": 45.21,
+  "source": "consulta-mamografia.ogg"
+}

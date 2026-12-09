@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Transcribe audios de WhatsApp y otros formatos con Whisper de forma local, con vocabulario clínico de mamografía.">
+  <meta name="color-scheme" content="light">
+  <title>Transcriptor mamográfico · Audio a texto</title>
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/static/styles.css">
+  <script src="/static/app.js" defer></script>
+</head>
+<body>
+  <div class="page-glow" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="Transcriptor mamográfico, inicio">
+      <img src="/static/favicon.svg" alt="" width="42" height="42">
+      <span class="brand-text">
+        <strong>Transcriptor</strong>
+        <small>mamográfico</small>
+      </span>
+    </a>
+    <span class="privacy-badge">
+      <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true">
+        <path d="M12 3 5 6v5c0 4.6 2.9 8.4 7 10 4.1-1.6 7-5.4 7-10V6l-7-3Z" fill="none" stroke="currentColor" stroke-width="1.8"/>
+        <path d="m9 12 2 2 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      Procesamiento local
+    </span>
+  </header>
+
+  <main class="shell">
+    <section class="hero" aria-labelledby="pageTitle">
+      <p class="kicker">Whisper + FFmpeg</p>
+      <h1 id="pageTitle">Notas de voz claras,<br><span>términos clínicos precisos.</span></h1>
+      <p class="lede">
+        Sube un audio de WhatsApp o cualquier otro formato. La aplicación lo prepara
+        automáticamente y lo convierte en texto, con un vocabulario de apoyo para
+        mamografía y radiología.
+      </p>
+    </section>
+
+    <div class="layout">
+      <div class="main-column">
+        <section class="card uploader" id="uploader" aria-labelledby="uploadTitle">
+          <div class="card-heading">
+            <div>
+              <p class="step">01 · Cargar audio</p>
+              <h2 id="uploadTitle">Tu archivo</h2>
+            </div>
+            <span class="limit-chip" id="limitChip">Máx. 100 MB</span>
+          </div>
+
+          <div class="inline-warning" id="serverWarning" role="status" hidden>
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+              <path d="M12 4 3 20h18L12 4Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+              <path d="M12 9v5m0 3v.01" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+            </svg>
+            <span>El servidor no encuentra FFmpeg. La carga funcionará, pero la conversión fallará hasta instalarlo.</span>
+          </div>
+
+          <div class="dropzone" id="dropzone" role="button" tabindex="0"
+               aria-controls="fileInput" aria-describedby="dropHelp dropMeta">
+            <input class="visually-hidden" id="fileInput" type="file"
+                   accept="audio/*,.ogg,.oga,.opus,.m4a,.mp3,.wav,.aac,.amr,.wma,.flac,.webm,.mp4,.3gp,.caf,.aiff,.aif,.m4b,.m4r,.wv,.ape,.mp2,.ac3,.dts,.mka">
+            <div class="drop-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" width="42" height="42">
+                <rect x="8" y="14" width="32" height="26" rx="7" fill="none" stroke="currentColor" stroke-width="2"/>
+                <path d="M19 14V11a3 3 0 0 1 3-3h4a3 3 0 0 1 3 3v3" fill="none" stroke="currentColor" stroke-width="2"/>
+                <path d="M24 26v9m0-9-4 4m4-4 4 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <p class="drop-title">Arrastra el audio aquí</p>
+            <p class="drop-sub" id="dropHelp">o <span class="text-link">selecciona un archivo</span></p>
+            <p class="drop-meta" id="dropMeta">OGG/Opus · M4A · MP3 · WAV · AMR · cualquier formato de audio</p>
+          </div>
+
+          <div class="file-card" id="fileCard" hidden>
+            <div class="file-icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32" width="30" height="30">
+                <path d="M8 4h11l6 6v18H8V4Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+                <path d="M19 4v6h6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+                <path d="M12 17h8M12 21h6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div class="file-details">
+              <p class="file-name" id="fileName">audio.ogg</p>
+              <p class="file-meta" id="fileSize">0 MB · listo para transcribir</p>
+            </div>
+            <button class="icon-button" id="removeFile" type="button" aria-label="Quitar archivo seleccionado">
+              <svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true">
+                <path d="m6 6 12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </button>
+          </div>
+
+          <div class="controls">
+            <div class="field">
+              <label for="language">Idioma del audio</label>
+              <div class="select-wrap">
+                <select id="language">
+                  <option value="es" selected>Español</option>
+                  <option value="auto">Detección automática</option>
+                  <option value="en">Inglés</option>
+                  <option value="pt">Portugués</option>
+                  <option value="fr">Francés</option>
+                </select>
+                <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
+                  <path d="m7 10 5 5 5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+              <p class="field-hint">Español activa el vocabulario clínico de mamografía.</p>
+            </div>
+            <button class="primary-button" id="submitBtn" type="button" disabled>
+              <span id="submitLabel">Transcribir audio</span>
+              <svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true">
+                <path d="M4 12h15m0 0-5-5m5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+          </div>
+
+          <p class="privacy-note">
+            <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true">
+              <rect x="5" y="10" width="14" height="10" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/>
+              <path d="M8 10V7a4 4 0 0 1 8 0v3" fill="none" stroke="currentColor" stroke-width="1.8"/>
+            </svg>
+            El audio se procesa en este servidor y se elimina al terminar. No se envía a servicios externos.
+          </p>
+        </section>
+
+        <section class="card progress-card" id="progressPanel" aria-labelledby="progressTitle" aria-live="polite" hidden>
+          <div class="progress-heading">
+            <div class="pulse" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+            <div>
+              <p class="step">Procesando</p>
+              <h2 id="progressTitle">Preparando el audio…</h2>
+              <p class="progress-detail" id="progressDetail">Validando el archivo con FFprobe.</p>
+            </div>
+          </div>
+          <div class="progress-track" id="progressTrack" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+            <div class="progress-fill" id="progressFill"></div>
+          </div>
+          <div class="progress-footer">
+            <span id="progressPercent">0%</span>
+            <span id="elapsedTime">00:00</span>
+          </div>
+          <p class="progress-hint" id="progressHint">La primera transcripción puede tardar más porque descarga el modelo de Whisper.</p>
+        </section>
+
+        <section class="card error-card" id="errorPanel" role="alert" hidden>
+          <div class="error-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="24" height="24">
+              <circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/>
+              <path d="M12 7v6m0 3v.01" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div class="error-body">
+            <p class="step">No se pudo transcribir</p>
+            <h2 id="errorTitle">Revisa el archivo</h2>
+            <p id="errorMessage">Ocurrió un problema al procesar el audio.</p>
+            <p class="error-hint" id="errorHint" hidden></p>
+          </div>
+          <button class="secondary-button" id="retryBtn" type="button">Intentar de nuevo</button>
+        </section>
+
+        <section class="card result-card" id="resultPanel" aria-labelledby="resultTitle" hidden>
+          <div class="result-heading">
+            <div>
+              <p class="step">02 · Resultado</p>
+              <h2 id="resultTitle">Transcripción</h2>
+            </div>
+            <span class="language-badge" id="languageBadge">Español</span>
+          </div>
+          <p class="result-meta" id="resultMeta"></p>
+          <div class="result-text" id="resultText" tabindex="0"></div>
+          <div class="result-actions">
+            <button class="primary-button compact" id="copyBtn" type="button">
+              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+                <rect x="8" y="8" width="11" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/>
+                <path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h2" fill="none" stroke="currentColor" stroke-width="1.8"/>
+              </svg>
+              <span id="copyLabel">Copiar texto</span>
+            </button>
+            <button class="secondary-button compact" id="downloadBtn" type="button">
+              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+                <path d="M12 4v11m0 0 4-4m-4 4-4-4M5 19h14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              Descargar .txt
+            </button>
+            <button class="ghost-button compact" id="newBtn" type="button">Nuevo audio</button>
+          </div>
+          <p class="copy-feedback" id="copyFeedback" role="status"></p>
+        </section>
+      </div>
+
+      <aside class="aside-column" aria-label="Información de la aplicación">
+        <section class="card aside-card accent-card">
+          <p class="step">Contexto clínico</p>
+          <h2>Pensado para mamografía</h2>
+          <p>
+            El prompt inicial incluye términos de imagen mamaria, informe BI-RADS,
+            tratamientos y anatomía para reducir errores en palabras técnicas.
+          </p>
+          <ul class="term-cloud" aria-label="Ejemplos de vocabulario">
+            <li>BI-RADS</li>
+            <li>Tomosíntesis</li>
+            <li>Microcalcificaciones</li>
+            <li>HER2</li>
+            <li>Ganglio centinela</li>
+            <li>Distorsión arquitectural</li>
+          </ul>
+        </section>
+
+        <section class="card aside-card">
+          <p class="step">Qué puedes subir</p>
+          <h2>Formatos sin complicaciones</h2>
+          <ul class="check-list">
+            <li>Notas de voz de WhatsApp en OGG/Opus</li>
+            <li>M4A, MP3, WAV, AMR, AAC, FLAC y más</li>
+            <li>Archivos con extensión desconocida: manda el contenido</li>
+            <li>Hasta <span id="audioLimitText">30 minutos</span> por audio</li>
+          </ul>
+        </section>
+
+        <section class="card aside-card">
+          <p class="step">Cómo funciona</p>
+          <ol class="mini-steps">
+            <li><span>1</span><div><strong>Valida</strong><p>FFprobe comprueba que el contenido sea audio real.</p></div></li>
+            <li><span>2</span><div><strong>Normaliza</strong><p>FFmpeg lo convierte a WAV mono de 16 kHz.</p></div></li>
+            <li><span>3</span><div><strong>Transcribe</strong><p>Whisper procesa el audio localmente con contexto clínico.</p></div></li>
+          </ol>
+        </section>
+
+        <p class="aside-disclaimer">
+          Esta herramienta es un apoyo de dictado. La transcripción no sustituye
+          la revisión de un profesional ni la verificación del informe clínico.
+        </p>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>Transcriptor mamográfico · Whisper local + FFmpeg</p>
+    <p>Los archivos temporales se eliminan después de cada solicitud.</p>
+  </footer>
+
+  <noscript>
+    <div class="noscript">Activa JavaScript para subir y transcribir audios desde esta página.</div>
+  </noscript>
+</body>
+</html>

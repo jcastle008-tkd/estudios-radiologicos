@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Transcriptor mamográfico">
+  <rect width="64" height="64" rx="16" fill="#0e7c72"/>
+  <g fill="none" stroke="#f7faf8" stroke-width="4" stroke-linecap="round">
+    <path d="M14 34v-4"/>
+    <path d="M23 42V22"/>
+    <path d="M32 49V15"/>
+    <path d="M41 42V22"/>
+    <path d="M50 34v-4"/>
+  </g>
+</svg>

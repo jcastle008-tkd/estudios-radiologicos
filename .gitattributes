@@ -1,0 +1,14 @@
+* text=auto
+*.py text eol=lf
+*.sh text eol=lf
+*.ps1 text eol=crlf
+*.md text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.json text eol=lf
+*.ogg binary
+*.m4a binary
+*.mp3 binary
+*.wav binary
+*.docx binary
+*.pdf binary
