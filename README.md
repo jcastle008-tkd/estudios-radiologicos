@@ -21,6 +21,11 @@ formato que FFmpeg pueda leer.
 
 ![Resultado de una transcripción con copia y descarga](docs/captura-resultado.png)
 
+> **Demo en vivo (temporal):** <https://movement-seq-maryland-complicated.trycloudflare.com>
+> — instancia local de este proyecto expuesta mediante Cloudflare Quick Tunnel. La URL deja de
+> funcionar cuando se apaga el equipo o el túnel; para una URL permanente hay que desplegar el
+> backend en un host con Python, FFmpeg y CPU (Hugging Face Spaces, Render, VPS, etc.).
+
 ---
 
 ## Índice
@@ -621,10 +626,8 @@ Estas limitaciones son relevantes para el vocabulario de mamografía:
 
 ## GitHub
 
-Repositorio publicado como **privado**:
-**<https://github.com/jcastle008-tkd/transcriptor-mamografico>**. Puedes cambiar la
-visibilidad desde *Settings → General → Danger Zone* si el proyecto debe ser
-público.
+Repositorio **público**:
+**<https://github.com/jcastle008-tkd/transcriptor-mamografico>**.
 
 Clonar:
 
