@@ -1,4 +1,4 @@
-# Transcriptor mamográfico
+﻿# Transcriptor mamográfico
 
 Aplicación web autocontenida para convertir notas de voz y archivos de audio en
 texto, con especial atención al vocabulario de **mamografía y radiología**. Está
@@ -21,7 +21,7 @@ formato que FFmpeg pueda leer.
 
 ![Resultado de una transcripción con copia y descarga](docs/captura-resultado.png)
 
-> **Demo en vivo (temporal):** <https://movement-seq-maryland-complicated.trycloudflare.com>
+> **Demo en vivo (temporal):** <https://specialties-imposed-reduced-los.trycloudflare.com>
 > — instancia local de este proyecto expuesta mediante Cloudflare Quick Tunnel. La URL deja de
 > funcionar cuando se apaga el equipo o el túnel; para una URL permanente hay que desplegar el
 > backend en un host con Python, FFmpeg y CPU (Hugging Face Spaces, Render, VPS, etc.).
