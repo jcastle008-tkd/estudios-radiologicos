@@ -180,7 +180,7 @@ def create_app(
             raise InvalidLanguageError(selected_language)
 
         started = time.perf_counter()
-        with tempfile.TemporaryDirectory(prefix="transcriptor-") as temp_dir:
+        with tempfile.TemporaryDirectory(prefix="estudios-radiologicos-") as temp_dir:
             source = Path(temp_dir) / "entrada.bin"
             wav_path = Path(temp_dir) / "audio.wav"
             try:

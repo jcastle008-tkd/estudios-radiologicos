@@ -200,4 +200,4 @@ def test_temporary_files_are_cleaned_after_success_and_error(
         )
 
     assert response.status_code in {200, 422}
-    assert not list(tmp_path.glob("transcriptor-*"))
+    assert not list(tmp_path.glob("estudios-radiologicos-*"))

@@ -17,7 +17,7 @@ from dotenv import load_dotenv
 BASE_DIR = Path(__file__).resolve().parent.parent
 load_dotenv(BASE_DIR / ".env")
 
-APP_NAME = "Transcriptor mamográfico"
+APP_NAME = "Estudios Radiológicos"
 APP_VERSION = "1.0.0"
 
 SUPPORTED_MODELS = (

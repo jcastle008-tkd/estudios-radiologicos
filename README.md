@@ -1,9 +1,9 @@
-# Transcriptor mamográfico
+﻿# Estudios Radiológicos
 
-Aplicación web autocontenida para convertir notas de voz y archivos de audio en
-texto, con especial atención al vocabulario de **mamografía y radiología**. Está
-pensada para audios que llegan por WhatsApp (OGG/Opus), M4A y cualquier otro
-formato que FFmpeg pueda leer.
+**Estudios Radiológicos** es una aplicación web autocontenida para convertir notas
+de voz y archivos de audio en texto, con especial atención al vocabulario de
+**mamografía y radiología**. Está pensada para audios que llegan por WhatsApp
+(OGG/Opus), M4A y cualquier otro formato que FFmpeg pueda leer.
 
 - **Backend:** Python + FastAPI.
 - **Frontend:** HTML, CSS y JavaScript sin frameworks.
@@ -628,13 +628,13 @@ Estas limitaciones son relevantes para el vocabulario de mamografía:
 ## GitHub
 
 Repositorio **público**:
-**<https://github.com/jcastle008-tkd/transcriptor-mamografico>**.
+**<https://github.com/jcastle008-tkd/estudios-radiologicos>**.
 
 Clonar:
 
 ```bash
-git clone https://github.com/jcastle008-tkd/transcriptor-mamografico.git
-cd transcriptor-mamografico
+git clone https://github.com/jcastle008-tkd/estudios-radiologicos.git
+cd estudios-radiologicos
 ```
 
 Inicialización y publicación desde cero:
@@ -642,12 +642,12 @@ Inicialización y publicación desde cero:
 ```bash
 git init
 git add .
-git commit -m "feat: transcriptor local de audios con Whisper y FFmpeg"
+git commit -m "feat: Estudios Radiológicos, transcripción local de audios con Whisper y FFmpeg"
 git branch -M main
 
 # Crea el repositorio vacío en GitHub (sin README ni .gitignore),
-# o usa: gh repo create jcastle008-tkd/transcriptor-mamografico --public --source=. --remote=origin
-git remote add origin https://github.com/jcastle008-tkd/transcriptor-mamografico.git
+# o usa: gh repo create jcastle008-tkd/estudios-radiologicos --public --source=. --remote=origin
+git remote add origin https://github.com/jcastle008-tkd/estudios-radiologicos.git
 git push -u origin main
 ```
 
@@ -655,7 +655,7 @@ Con GitHub CLI:
 
 ```bash
 gh auth login
-gh repo create jcastle008-tkd/transcriptor-mamografico \
+gh repo create jcastle008-tkd/estudios-radiologicos \
   --public --source=. --remote=origin --push
 ```
 
@@ -678,7 +678,7 @@ La demo pública está desplegada como servicio web de Render y conectada a este
 repositorio:
 
 - **URL fija:** <https://trans-im-diagnosticas.onrender.com>
-- **Servicio:** `trans-im-diagnosticas` (web service, región Virginia, plan Free).
+- **Servicio:** `estudios-radiologicos` (web service, región Virginia, plan Free).
 - **Repositorio y rama:** este repo, rama `main`.
 - **Despliegue automático:** activado con `autoDeployTrigger: commit`; cada push a
   `main` construye y despliega una nueva versión sin pasos manuales.
