@@ -1,4 +1,4 @@
-﻿# Transcriptor mamográfico
+# Transcriptor mamográfico
 
 Aplicación web autocontenida para convertir notas de voz y archivos de audio en
 texto, con especial atención al vocabulario de **mamografía y radiología**. Está
@@ -21,10 +21,10 @@ formato que FFmpeg pueda leer.
 
 ![Resultado de una transcripción con copia y descarga](docs/captura-resultado.png)
 
-> **Demo en vivo (temporal):** <https://specialties-imposed-reduced-los.trycloudflare.com>
-> — instancia local de este proyecto expuesta mediante Cloudflare Quick Tunnel. La URL deja de
-> funcionar cuando se apaga el equipo o el túnel; para una URL permanente hay que desplegar el
-> backend en un host con Python, FFmpeg y CPU (Hugging Face Spaces, Render, VPS, etc.).
+> **Demo pública (URL fija):** <https://trans-im-diagnosticas.onrender.com>
+> — desplegada en Render y conectada a este repositorio. Por las limitaciones del plan gratuito
+> usa Whisper `base` y límites de 25 MB / 5 min; la primera petición tras inactividad puede tardar
+> alrededor de un minuto. Para mayor precisión, usa `small` en local o sube de plan.
 
 ---
 
@@ -45,8 +45,9 @@ formato que FFmpeg pueda leer.
 13. [Mejoras futuras](#mejoras-futuras)
 14. [Solución de problemas](#solución-de-problemas)
 15. [GitHub](#github)
-16. [Documentación adicional](#documentación-adicional)
-17. [Licencia](#licencia)
+16. [Despliegue en Render](#despliegue-en-render)
+17. [Documentación adicional](#documentación-adicional)
+18. [Licencia](#licencia)
 
 ---
 
@@ -645,7 +646,7 @@ git commit -m "feat: transcriptor local de audios con Whisper y FFmpeg"
 git branch -M main
 
 # Crea el repositorio vacío en GitHub (sin README ni .gitignore),
-# o usa: gh repo create jcastle008-tkd/transcriptor-mamografico --private --source=. --remote=origin
+# o usa: gh repo create jcastle008-tkd/transcriptor-mamografico --public --source=. --remote=origin
 git remote add origin https://github.com/jcastle008-tkd/transcriptor-mamografico.git
 git push -u origin main
 ```
@@ -655,7 +656,7 @@ Con GitHub CLI:
 ```bash
 gh auth login
 gh repo create jcastle008-tkd/transcriptor-mamografico \
-  --private --source=. --remote=origin --push
+  --public --source=. --remote=origin --push
 ```
 
 **Nunca** guardes un PAT, contraseña o `.env` en el repositorio. Usa
@@ -670,6 +671,55 @@ Archivos que no deben subirse y ya están en `.gitignore`:
 - `__pycache__/`, `.pytest_cache/`
 - temporales y logs
 - audios locales de prueba con datos reales
+
+## Despliegue en Render
+
+La demo pública está desplegada como servicio web de Render y conectada a este
+repositorio:
+
+- **URL fija:** <https://trans-im-diagnosticas.onrender.com>
+- **Servicio:** `trans-im-diagnosticas` (web service, región Virginia, plan Free).
+- **Repositorio y rama:** este repo, rama `main`.
+- **Despliegue automático:** activado con `autoDeployTrigger: commit`; cada push a
+  `main` construye y despliega una nueva versión sin pasos manuales.
+- **Health check:** `/api/health`.
+- **Runtime:** Python nativo de Render; FFmpeg y FFprobe ya están disponibles en
+  la imagen.
+- **Build command:** `pip install -r requirements.txt`.
+- **Start command:** `uvicorn app.main:app --host 0.0.0.0 --port $PORT`.
+
+Variables configuradas en Render para que el servicio quepa en el plan gratuito
+(512 MB de RAM y 0,1 CPU):
+
+| Variable | Valor | Motivo |
+|---|---|---|
+| `WHISPER_MODEL` | `base` | `small` agota la memoria del plan gratuito. |
+| `WHISPER_COMPUTE_TYPE` | `int8` | Menor consumo de RAM. |
+| `WHISPER_CPU_THREADS` | `1` | Ajuste al CPU disponible. |
+| `WHISPER_BEAM_SIZE` | `1` | Reduce el tiempo de inferencia en el plan gratuito. |
+| `WHISPER_PRELOAD` | `false` | Evita bloquear el arranque descargando el modelo. |
+| `WHISPER_MODEL_DIR` | `models` | Caché local del modelo (no persistente). |
+| `MAX_UPLOAD_MB` | `25` | Límite prudente para el plan gratuito. |
+| `MAX_AUDIO_MINUTES` | `5` | Evita audios que puedan superar el tiempo razonable de respuesta. |
+| `OMP_NUM_THREADS`, `MALLOC_ARENA_MAX` | `1`, `2` | Limitan el uso de CPU/RAM. |
+
+Notas del plan gratuito:
+
+- La instancia **se duerme tras 15 minutos de inactividad**; la primera petición
+  posterior puede tardar alrededor de un minuto en despertar y descargar/cargar el
+  modelo.
+- Con `base` la precisión es menor que con `small`: en la prueba pública
+  `BI-RADS` se transcribió como `VirADS` y «cincuenta y cuatro» como «50 y 4».
+  Para uso real se recomienda `small` o superior en un plan con al menos 2 GB de
+  RAM o en un servidor propio.
+- El plan gratuito no incluye disco persistente. El modelo se descarga de nuevo
+  cuando la instancia se recrea.
+
+Comprobación rápida tras un despliegue:
+
+```bash
+curl https://trans-im-diagnosticas.onrender.com/api/health
+```
 
 ## Documentación adicional
 
