@@ -762,9 +762,10 @@ Notas del plan gratuito:
   posterior puede tardar alrededor de un minuto en despertar y descargar/cargar el
   modelo.
 - Con `base` la precisión es menor que con `small`: en la prueba pública
-  `BI-RADS` se transcribió como `VirADS` y «cincuenta y cuatro» como «50 y 4».
-  Para uso real se recomienda `small` o superior en un plan con al menos 2 GB de
-  RAM o en un servidor propio.
+  `BI-RADS` se transcribió como `VirADS4B` y «cincuenta y cuatro» como «50 y 4»;
+  el glosario sí permitió conservar `HER2` y el resto del vocabulario. Para uso
+  real se recomienda `small` o superior en un plan con al menos 2 GB de RAM o en
+  un servidor propio.
 - El plan gratuito no incluye disco persistente. El modelo se descarga de nuevo
   cuando la instancia se recrea.
 
