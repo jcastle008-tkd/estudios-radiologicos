@@ -52,6 +52,7 @@ LANGUAGE_LABELS: dict[str, str] = {
     "ko": "Coreano",
 }
 
+# Prompt de respaldo si terminology.json falta o no se puede cargar.
 DEFAULT_INITIAL_PROMPT = (
     "Transcripción de una consulta médica en español sobre mamografía y "
     "radiología. Vocabulario: mamografía, mastografía, tomosíntesis, ecografía "
@@ -121,6 +122,7 @@ class Settings:
     base_dir: Path = BASE_DIR
     static_dir: Path = BASE_DIR / "static"
     model_dir: Path = BASE_DIR / "models"
+    glossary_file: Path = BASE_DIR / "terminology.json"
 
     max_upload_bytes: int = 100 * _MB
     max_audio_seconds: float = 30 * 60
@@ -135,7 +137,9 @@ class Settings:
     cpu_threads: int = 0
     beam_size: int = 5
     preload_model: bool = False
-    initial_prompt: str | None = DEFAULT_INITIAL_PROMPT
+    # None = usar el prompt y las hotwords generados desde terminology.json.
+    # Una cadena no vacía los sustituye; una cadena vacía los desactiva.
+    initial_prompt: str | None = None
     hotwords: str | None = None
 
     default_language: str = "es"
@@ -190,16 +194,14 @@ class Settings:
         upload_mb = _env_int("MAX_UPLOAD_MB", 100, 1, 2048)
         audio_minutes = _env_float("MAX_AUDIO_MINUTES", 30.0, 0.1, 240.0)
         prompt_env = os.getenv("WHISPER_INITIAL_PROMPT")
-        initial_prompt = (
-            DEFAULT_INITIAL_PROMPT
-            if prompt_env is None
-            else (prompt_env.strip() or None)
-        )
-        hotwords_env = os.getenv("WHISPER_HOTWORDS", "").strip()
+        initial_prompt = None if prompt_env is None else prompt_env.strip()
+        hotwords_env = os.getenv("WHISPER_HOTWORDS")
+        hotwords = None if hotwords_env is None else hotwords_env.strip()
 
         return cls(
             static_dir=BASE_DIR / "static",
             model_dir=_resolve_path(_env("WHISPER_MODEL_DIR", "models")),
+            glossary_file=_resolve_path(_env("GLOSSARY_FILE", "terminology.json")),
             max_upload_bytes=upload_mb * _MB,
             max_audio_seconds=audio_minutes * 60,
             ffmpeg_binary=_env("FFMPEG_BINARY", "ffmpeg"),
@@ -213,7 +215,7 @@ class Settings:
             beam_size=_env_int("WHISPER_BEAM_SIZE", 5, 1, 10),
             preload_model=_env_bool("WHISPER_PRELOAD", False),
             initial_prompt=initial_prompt,
-            hotwords=hotwords_env or None,
+            hotwords=hotwords,
             default_language=_env("DEFAULT_LANGUAGE", "es").lower(),
         )
 

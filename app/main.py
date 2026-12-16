@@ -158,6 +158,7 @@ def create_app(
     @app.get("/api/health")
     async def api_health() -> dict[str, Any]:
         ffmpeg_ok, ffprobe_ok = tools_status(settings)
+        glossary = getattr(whisper, "glossary", None)
         return {
             "status": "ok" if ffmpeg_ok and ffprobe_ok else "degraded",
             "ffmpeg": ffmpeg_ok,
@@ -166,6 +167,12 @@ def create_app(
                 "loaded": bool(getattr(whisper, "loaded", False)),
                 "model": settings.model_name,
                 "device": settings.device,
+            },
+            "glossary": {
+                "terms": getattr(glossary, "term_count", 0),
+                "prompt_chars": len(getattr(glossary, "prompt", "") or ""),
+                "hotwords_chars": len(getattr(glossary, "hotwords", "") or ""),
+                "loaded": glossary is not None and getattr(glossary, "error", None) is None,
             },
         }
 

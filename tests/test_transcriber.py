@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import sys
 import types
+from dataclasses import replace
 from pathlib import Path
 
 import pytest
@@ -88,6 +89,40 @@ def test_other_language_does_not_use_spanish_prompt(fake_whisper, whisper_settin
     kwargs = fake_whisper.instances[0].transcribe_kwargs
     assert kwargs["language"] == "en"
     assert "initial_prompt" not in kwargs
+
+
+def test_glossary_is_used_when_there_are_no_env_overrides(fake_whisper, whisper_settings) -> None:
+    settings = replace(whisper_settings, initial_prompt=None, hotwords=None)
+    transcriber = WhisperTranscriber(settings)
+    transcriber.transcribe(Path("audio.wav"), "es")
+
+    kwargs = fake_whisper.instances[0].transcribe_kwargs
+    assert "BI-RADS" in kwargs["initial_prompt"]
+    assert "mamografía" in kwargs["initial_prompt"]
+    assert "radioterapia" in kwargs["hotwords"]
+    assert transcriber.status()["glossary"]["terms"] >= 800
+    assert transcriber.status()["glossary"]["loaded"] is True
+
+
+def test_glossary_is_not_applied_to_auto_or_other_languages(fake_whisper, whisper_settings) -> None:
+    settings = replace(whisper_settings, initial_prompt=None, hotwords=None)
+    for language in ("auto", "en"):
+        transcriber = WhisperTranscriber(settings)
+        transcriber.transcribe(Path("audio.wav"), language)
+
+    for model in fake_whisper.instances:
+        assert "initial_prompt" not in model.transcribe_kwargs
+        assert "hotwords" not in model.transcribe_kwargs
+
+
+def test_empty_env_overrides_disable_glossary_for_spanish(fake_whisper, whisper_settings) -> None:
+    settings = replace(whisper_settings, initial_prompt="", hotwords="")
+    transcriber = WhisperTranscriber(settings)
+    transcriber.transcribe(Path("audio.wav"), "es")
+
+    kwargs = fake_whisper.instances[0].transcribe_kwargs
+    assert "initial_prompt" not in kwargs
+    assert "hotwords" not in kwargs
 
 
 def test_model_is_loaded_only_once(fake_whisper, whisper_settings) -> None:

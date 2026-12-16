@@ -22,6 +22,7 @@ from .errors import (
     NoSpeechDetectedError,
     TranscriptionFailedError,
 )
+from .glossary import Glossary
 
 logger = logging.getLogger(__name__)
 
@@ -49,6 +50,7 @@ class WhisperTranscriber:
 
     def __init__(self, settings: Settings) -> None:
         self.settings = settings
+        self.glossary = Glossary.load(settings.glossary_file)
         self._model: Any | None = None
         self._model_lock = threading.Lock()
         self._inference_lock = threading.Lock()
@@ -63,6 +65,12 @@ class WhisperTranscriber:
             "model": self.settings.model_name,
             "device": self.settings.device,
             "compute_type": self.settings.compute_type,
+            "glossary": {
+                "terms": self.glossary.term_count,
+                "prompt_chars": len(self.glossary.prompt),
+                "hotwords_chars": len(self.glossary.hotwords),
+                "loaded": self.glossary.error is None,
+            },
         }
 
     def load(self) -> Any:
@@ -119,10 +127,23 @@ class WhisperTranscriber:
 
         model = self.load()
         initial_prompt = None
+        hotwords = None
         # El prompt clínico está redactado en español. No se impone en otros
         # idiomas ni en detección automática para no sesgar la detección.
-        if language == "es" and self.settings.initial_prompt:
-            initial_prompt = self.settings.initial_prompt
+        if language == "es":
+            if self.settings.initial_prompt is not None:
+                initial_prompt = self.settings.initial_prompt.strip() or None
+            else:
+                initial_prompt = self.glossary.prompt.strip() or None
+
+            if self.settings.hotwords is not None:
+                hotwords = self.settings.hotwords.strip() or None
+            else:
+                hotwords = self.glossary.hotwords.strip() or None
+        elif self.settings.hotwords is not None:
+            # Las hotwords personalizadas se aplican en cualquier idioma; las
+            # del glosario fijo son vocabulario español y solo se usan en es.
+            hotwords = self.settings.hotwords.strip() or None
 
         options: dict[str, Any] = {
             "language": None if language == "auto" else language,
@@ -140,8 +161,8 @@ class WhisperTranscriber:
         }
         if initial_prompt:
             options["initial_prompt"] = initial_prompt
-        if self.settings.hotwords:
-            options["hotwords"] = self.settings.hotwords
+        if hotwords:
+            options["hotwords"] = hotwords
 
         started = time.perf_counter()
         try:

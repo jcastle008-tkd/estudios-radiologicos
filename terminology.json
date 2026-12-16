@@ -1,0 +1,4896 @@
+{
+  "version": 1,
+  "source": {
+    "name": "RadiologyInfo.org — Glosario de términos",
+    "url": "https://www.radiologyinfo.org/es/glossary-index?showall=true",
+    "retrieved": "2026-12-16",
+    "note": "Los términos se usan como vocabulario de reconocimiento. No se copian definiciones; consulta la fuente para su significado. Los términos marcados como 'manual' completan el glosario con vocabulario de mama y abreviaturas habituales."
+  },
+  "prompt": {
+    "intro": "Transcripción de una consulta médica en español sobre mamografía y radiología. Vocabulario: ",
+    "max_chars": 420
+  },
+  "hotwords": {
+    "max_chars": 380
+  },
+  "entries": [
+    {
+      "term": "BI-RADS",
+      "priority": 1,
+      "enabled": true,
+      "source": "manual"
+    },
+    {
+      "term": "mamografía",
+      "priority": 1,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "mastografía",
+      "priority": 1,
+      "enabled": true,
+      "source": "manual"
+    },
+    {
+      "term": "tomosíntesis",
+      "priority": 1,
+      "enabled": true,
+      "source": "manual"
+    },
+    {
+      "term": "ecografía mamaria",
+      "priority": 1,
+      "enabled": true,
+      "source": "manual"
+    },
+    {
+      "term": "microcalcificaciones",
+      "priority": 1,
+      "enabled": true,
+      "source": "manual"
+    },
+    {
+      "term": "nódulo",
+      "priority": 1,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "masa",
+      "priority": 1,
+      "enabled": true,
+      "source": "manual"
+    },
+    {
+      "term": "distorsión arquitectural",
+      "priority": 1,
+      "enabled": true,
+      "source": "manual"
+    },
+    {
+      "term": "asimetría focal",
+      "priority": 1,
+      "enabled": true,
+      "source": "manual"
+    },
+    {
+      "term": "carcinoma ductal in situ",
+      "priority": 1,
+      "enabled": true,
+      "source": "manual"
+    },
+    {
+      "term": "carcinoma invasivo",
+      "priority": 1,
+      "enabled": true,
+      "source": "manual"
+    },
+    {
+      "term": "carcinoma lobulillar in situ",
+      "priority": 1,
+      "enabled": true,
+      "source": "manual"
+    },
+    {
+      "term": "receptores de estrógeno",
+      "priority": 1,
+      "enabled": true,
+      "source": "manual"
+    },
+    {
+      "term": "receptor de progesterona",
+      "priority": 1,
+      "enabled": true,
+      "source": "manual"
+    },
+    {
+      "term": "HER2",
+      "priority": 1,
+      "enabled": true,
+      "source": "manual"
+    },
+    {
+      "term": "ganglio centinela",
+      "priority": 1,
+      "enabled": true,
+      "source": "manual"
+    },
+    {
+      "term": "cuadrantectomía",
+      "priority": 1,
+      "enabled": true,
+      "source": "manual"
+    },
+    {
+      "term": "mastectomía",
+      "priority": 1,
+      "enabled": true,
+      "source": "manual"
+    },
+    {
+      "term": "radioterapia",
+      "priority": 1,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "quimioterapia",
+      "priority": 1,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "tamoxifeno",
+      "priority": 1,
+      "enabled": true,
+      "source": "manual"
+    },
+    {
+      "term": "letrozol",
+      "priority": 1,
+      "enabled": true,
+      "source": "manual"
+    },
+    {
+      "term": "anastrozol",
+      "priority": 1,
+      "enabled": true,
+      "source": "manual"
+    },
+    {
+      "term": "tejido fibroglandular",
+      "priority": 1,
+      "enabled": true,
+      "source": "manual"
+    },
+    {
+      "term": "densidad del seno",
+      "priority": 1,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "implantes mamarios",
+      "priority": 1,
+      "enabled": true,
+      "source": "manual"
+    },
+    {
+      "term": "adenopatía",
+      "priority": 1,
+      "enabled": true,
+      "source": "manual"
+    },
+    {
+      "term": "metástasis",
+      "priority": 1,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "cáncer de mama",
+      "priority": 1,
+      "enabled": true,
+      "source": "manual"
+    },
+    {
+      "term": "cribado",
+      "priority": 1,
+      "enabled": true,
+      "source": "manual"
+    },
+    {
+      "term": "fibroadenoma",
+      "priority": 1,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "quiste",
+      "priority": 1,
+      "enabled": true,
+      "source": "manual"
+    },
+    {
+      "term": "papiloma",
+      "priority": 1,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "proyección craneocaudal",
+      "priority": 1,
+      "enabled": true,
+      "source": "manual"
+    },
+    {
+      "term": "proyección mediolateral oblicua",
+      "priority": 1,
+      "enabled": true,
+      "source": "manual"
+    },
+    {
+      "term": "biopsia estereotáctica",
+      "priority": 1,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "biopsia guiada por imágenes",
+      "priority": 1,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "resonancia magnética",
+      "priority": 1,
+      "enabled": true,
+      "source": "manual"
+    },
+    {
+      "term": "tomografía computarizada",
+      "priority": 1,
+      "enabled": true,
+      "source": "manual"
+    },
+    {
+      "term": "ultrasonido diagnóstico",
+      "priority": 1,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "radiografía",
+      "priority": 1,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "radiología de intervención",
+      "priority": 1,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "material de contraste",
+      "priority": 1,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "radiación ionizante",
+      "priority": 1,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "radiología",
+      "priority": 1,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "radiólogo",
+      "priority": 1,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "tumor",
+      "priority": 1,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "lesión",
+      "priority": 1,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "linfadenopatía",
+      "priority": 1,
+      "enabled": true,
+      "source": "manual"
+    },
+    {
+      "term": "biopsia",
+      "priority": 2,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "biopsia con aguja",
+      "priority": 2,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "biopsia asistida por vacío",
+      "priority": 2,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "biopsia por escisión",
+      "priority": 2,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "biopsia por aguja",
+      "priority": 2,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "biopsia cerrada de huesos",
+      "priority": 2,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "localización del alambre",
+      "priority": 2,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "imágenes por resonancia magnética (RMN)",
+      "priority": 2,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "tomografía computarizada (TC)",
+      "priority": 2,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "tomografía computarizada con detectores múltiples (TCDM)",
+      "priority": 2,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "tomografía computarizada de baja dosis (LDCT)",
+      "priority": 2,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "tomografía por emisión de positrones (PET)",
+      "priority": 2,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "tomografía computarizada por emisión de un solo positrón (SPECT)",
+      "priority": 2,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "ultrasonido, diagnóstico",
+      "priority": 2,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "ultrasonido Doppler",
+      "priority": 2,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "Doppler a color",
+      "priority": 2,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "Doppler espectral",
+      "priority": 2,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "Doppler de poder",
+      "priority": 2,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "angiografía",
+      "priority": 2,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "angiografía por resonancia magnética",
+      "priority": 2,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "fluoroscopia",
+      "priority": 2,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "braquiterapia",
+      "priority": 2,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "catéter",
+      "priority": 2,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "stent",
+      "priority": 2,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "ablación de tumor",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "ablación endometrial",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "ablación por radiofrecuencia",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "absceso",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "accidente cerebrovascular",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "acelerador lineal (LINAC)",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "acetamenofena",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "acetaminofteno",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "ácido desoxirribonucleico (ADN)",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "ácido úrico",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "acropaquia",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "activador tisular del plasminógeno (t-PA)",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "acute",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "Adcetris®",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "adenoma de colon",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "adenoma pituitario",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "agente adormecedor",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "agente embólico",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "agente trombolítico",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "agentes desespesadores de la sangre",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "agentes particulados",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "AINE",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "alambre guía",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "aldosteronismo primario",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "alogénico",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "aloinjerto",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "Alopurinol",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "alvéolos",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "amniocentesis",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "analgésico",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "andrógeno",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "anelgesia epidural",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "anemia",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "anemia falciforme",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "anestesia",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "anestesia espinal",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "anestesia general",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "anestesia local",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "anestésico local",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "anestésicos",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "anestesiólogo",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "aneurisma",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "aneurisma aórtico",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "angina",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "angiogénesis",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "angiografía por catéter",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "angiograma",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "angioplastia",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "angioplastía por balón",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "angiotomografía computarizada (ATC)",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "anillo fibroso",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "ano",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "Anti-tripsina alfa-1 (A1AT)",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "antibióticos",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "anticonvulsivo",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "anticuerpos",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "anticuerpos monoclonales",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "antígeno carcinoembrionario",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "antígeno prostático específico (PSA)",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "aorta abdominal",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "aparato de administración",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "apéndice",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "apendicolito",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "arcoterapia volumétrica modulada (VMAT)",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "arritmia",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "artefactos",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "arteria",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "arteria carótida",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "arteria femoral",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "arterias coronarias",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "articulación sacroilíaca",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "artritis",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "artritis reumatoidea",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "asbestos",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "ascitis",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "ascitis intratable",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "asintomático",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "asistencia con balón",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "asma",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "aspiración con aguja",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "aspiración con aguja fina",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "aspirina",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "ataque cerebral isquémico",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "ataque isquémico transitorio (AIT)",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "aterectomía",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "aterosclerosis",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "atresia biliar",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "atrofia",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "auditoría",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "aura",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "autenticación",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "autólogo",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "autorización",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "bario (Ba)",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "bazo",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "benigno",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "Bexxar®",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "bilis",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "biopsia endometrial",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "Bisturí de rayos gamma",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "bloqueador beta",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "bolsa amniótica",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "braquitearpia de baja dosis (LDR)",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "braquiterapia de alta dosis (HDR)",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "braquiterapia permanente",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "braquiterapia temporaria",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "brazo con forma de C",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "BRCA1 y BRCA2",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "broncoscopia",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "broncoscopio",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "bronquiectasia",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "bronquios",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "bronquitis",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "bulla",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "bursa",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "C-11 PIB",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "CA-125",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "calcificación",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "cámara gamma",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "canal espinal",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "cáncer",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "cáncer colorrectal",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "cáncer de próstata",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "cáncer gástrico difuso hereditario",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "carcinoma de células escamosas",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "carcinoma ductal in situ (CDIS)",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "carcinoma hepatocelular",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "cartílago de labrum",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "cataratas",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "catéter central de inserción periférica (CCIP)",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "catéter de Foley",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "catéter de línea media",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "catéter tunelizado",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "cauterizar",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "cavidad nasal",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "cavidad peritoneal",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "cavidad uterina",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "cefalométrico",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "célula B",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "célula de Reed-Sternberg",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "célula nerviosa",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "células gliales",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "cemento ortopédico",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "cerebral",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "cervical",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "cerviz",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "cianosis",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "ciclo menstrual",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "ciclotrón",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "ciego",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "cifrado",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "cirugía de baipás coronario",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "cirugía de reducción del volumen pulmonar",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "cirugía endovascular",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "cistoscopia",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "citología de esputo",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "claudicación",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "claustrofobia",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "clopidogrel",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "coagulación de la sangre",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "coagulación sanguínea",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "coagular",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "coágulo sanguíneo",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "colangiografía transhepática percutánea (CTHP)",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "colangiopancreatografía retrógrada endoscópica (CPRE)",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "colangitis esclerosante",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "colectomía parcial",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "colesterol",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "colitis ulcerative",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "colocación de stent",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "colocación de stent vascular",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "colon",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "colon sigmoide",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "colonografía por TC (CTC)",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "colonoscopia",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "colonoscopio",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "colostomía",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "concusión",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "conductos lácteos",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "congénito",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "contusion",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "convulsión",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "convulsión grand mal",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "convulsión petit mal",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "convulsión tónico-clónica",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "cranial",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "craniofacial",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "criosonda",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "cuajar",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "cuello uterino",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "datos biométricos",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "deficiencia de anti-tripsina alfa-1 (A1AD)",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "deglución de bario",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "densidad",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "densitometría",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "derrame cerebral",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "derrame cerebral embólico",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "derrame cerebral hemorrágico",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "derrame cerebral trombótico",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "desfibrilador",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "desvío quirúrgico",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "detección asistida por computadora (AC)",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "detector electrónico",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "deterioro cognitivo moderado (MCI)",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "diabetes (diabetes mellitus)",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "diafragma",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "diálisis",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "diámetro interior",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "diarrea",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "dietólogos",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "dilatación y curetaje (D&C)",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "dilatado",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "disco herniado",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "discos intervertebrales",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "disección",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "disección de ganglio linfático axilar",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "disfagia",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "disfunción del piso pélvico",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "divertículo",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "dolor de cabeza primario",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "dolor de cabeza secundario",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "dolor de cabeza tensional",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "dosimetrista",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "ducto pancreático",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "ductos biliares",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "ductos lácteos",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "duodenum",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "dura mater",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "ecocardiograma",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "ecocardiograma de estrés",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "ecografía",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "edema",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "edema pulmonar",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "efusión pleural",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "electrocardiograma",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "electrodo aguja",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "electrodos de radiofrecuencia",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "embarazo ectópico",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "embolismo",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "embolismo pulmonar",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "embolización",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "émbolo",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "embrión",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "empiema",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "encefalitis",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "encefalopatía",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "endarterectomía carotídea",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "endoluminal",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "endometrio",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "endoscopia",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "endoscopía con cápsula de video",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "endoscopio",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "endovaginal",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "enema",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "enema de bario de contraste doble (DCBE)",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "enfermedad arterial periférica (EAP)",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "enfermedad autoinmune",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "enfermedad de Crohn",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "enfermedad de Graves",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "enfermedad de las arterias coronarias",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "enfermedad de Paget",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "enfermedad inflamatoria de los intestinos (IBD)",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "enfermedad periodontal",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "enfermedad pulmonar intersticial",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "enfermedad pulmonar obstructiva crónica (EPOC)",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "enfermedad vascular",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "enfermedades de transmisión sexual (ETS)",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "enfermeros de radioncología",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "enfisema",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "enteritis regional (enfermedad de Crohn)",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "enteroclisis por TC",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "enzima",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "epididimitis",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "epidídimo",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "esclerosante",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "esclerosis múltiple",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "escoliosis",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "escroto",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "esofagectomía",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "esofagitis",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "esófago",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "esófago de Barrett",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "esofagogastrectomía",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "esofagograma",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "esofagoscopio",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "espacio pleural",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "espacio subaracnoideo",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "espectroscopia de RMN (MRS)",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "espéculo",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "esperma",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "espiral endorrectal",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "espirometría",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "espirómetro",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "espirómetro de incentivo",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "esputo",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "estadificación",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "esteatosis hepática",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "estenosis",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "estimulación del nervio vago (VNS)",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "estimulador del nervio vago",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "estreñimiento",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "estroma fibromuscular anterior",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "etapa",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "examen óseo",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "examen rectal digital",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "exploración de los huesos con radioisótopos",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "exploración por TC o TAC",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "exploración(es)",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "faringe",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "feto",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "fibras nerviosas",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "fibrocartilaginoso",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "fibroide",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "fibroma",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "fibroquístico",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "fibrosis quística",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "fibrosis sistémica nefrogénica",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "filtros de recuperación opcional",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "físicos de radiación médica",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "fístula",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "fístula arteriovenosa",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "fisura",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "flebitis",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "flebografía",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "fltro de vena cava inferior (IVC)",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "fluoroscopio",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "fontanela",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "formación de metástasis",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "fraccionamiento",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "fractura",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "fracturas de compresión vertebral",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "funda",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "fusión espinal",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "gadolinio",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "gammagrafía de perfusión miocárdica",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "gammagrafía osea",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "gammagrafía V/Q del pulmón",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "ganglios linfáticos",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "gantry",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "gas argón",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "gastrointestinal (GI)",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "gastropatía",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "glándula",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "glándula adrenal",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "glándula endocrina",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "glándula pituitaria",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "glándula prostática",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "glándula tiroides",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "glandular",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "glándulas paratiroides",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "glioma",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "glóbulos blancos",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "glóbulos rojos",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "Glucophage® (metformina)",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "glucosa",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "hallazgo incidental",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "hematoma",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "hematoma epidural",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "hematoma subdural",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "hemodiálisis",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "hemoglobina",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "hemoptisis",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "hemorragia subaracnoidea",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "hemotórax",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "heparina",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "hepatoma",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "hiato diafragmático",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "hidrocéfalo",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "hielo letal",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "hígado",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "hipercalcemia",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "hiperparatiroidismo",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "hiperparatiroidismo secundario",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "hiperplasia prostática benigna (BPH)",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "hipertensión portal",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "hipertensión pulmonar",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "hipertensión renal",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "hipertiroidismo",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "hipoatenuante",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "hipotiroidismo",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "histerectomía",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "histerosalpingografía",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "histeroscopia",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "histeroscopio",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "hormona",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "hospicio",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "ibuprofeno",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "ictericia",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "íleon",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "ileostomía",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "impactado",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "implante",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "implante post carga",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "impotencia",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "incontinencia",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "indolente",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "infarto",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "infarto de miocardio",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "inflamación",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "información médica electrónica",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "injerto",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "inmunoterapia",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "insuficiencia cardíaca congestiva",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "integridad de la información",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "interferón",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "intersticio",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "intestino delgado",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "intestino grueso",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "intestinos",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "íntima",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "intracranial",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "intraoral",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "intrauterino",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "intravenoso (adentro de una vena)",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "invasivo",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "irradiación",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "irradiación total de los ganglios linfáticos",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "irradiación total del cuerpo",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "isótopo",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "isquemia",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "Itrio 90 (Y90)",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "laceración",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "laparoscopia",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "laparoscopio",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "laparotomía",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "láser",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "laxante",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "lesión penetrante",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "lesión traumática moderada del cerebro",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "lesiones cortantes",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "leucemia",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "linfa",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "linfangiografía",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "linfedema",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "Linfoadenopatía",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "linfocitos",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "linfogammagrafía",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "linfoma",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "linfoma de Hodgkin (LH)",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "linfoma no-Hodgkin",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "líquido cefalorraquídeo",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "lóbulos",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "localización",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "lumbar",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "lumen del apéndice",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "lumen, lúmenes",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "lumpectomia",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "malformación arteriovenosa (AVM)",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "malformaciones linfáticas",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "malformaciones vasculares",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "malformaciones venosas (MV)",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "maligno",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "mandíbula",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "manguito rotador",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "mapeo del cerebro",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "marcador fidiuciario",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "marcapasos",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "marcapasos cardíaco",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "margen",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "material radioactivo",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "maxila",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "media",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "mediastino",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "medicina nuclear",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "médico remitente",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "médula espinal",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "médula ósea",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "melanoma",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "membrana",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "membrana aracnoidea",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "meninges",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "meningitis",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "menopausia",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "menstruación",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "mesenterio",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "metabolismo",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "micro stent",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "mielografía",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "mielograma",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "mieloma",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "mieloma múltiple",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "migraña",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "mini derrame cerebral",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "mínimamente invasivo",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "miomas",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "miomectomía",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "miometrio",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "miopatía",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "modalidad",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "mucus",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "musculoesquelético",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "narcótico",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "necrosis",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "nefropatía",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "neoplasma",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "nervio vago",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "neumólogo",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "neumonitis por radiación",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "neumotórax",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "neumotórax espontáneo",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "neuroestimuladores",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "neurológico",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "neurona",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "neuroradiología",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "nitrógeno líquido",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "nivel basal",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "no invasivo",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "no radiológico",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "no repudio",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "núcleo",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "ocluido",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "oncología",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "oncólogo/a",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "ooforectomía",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "orquitis",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "ortopedia",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "osteoartritis",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "osteomielitis",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "osteopenia",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "osteoporosis",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "ovario",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "ovillos neurofibrilares",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "ovulación",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "oximetría de pulso",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "palpable",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "páncreas",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "pancreatitis",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "pancreatografía",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "paracentesis serial",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "paranasal",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "patología",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "patólogo",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "percutánea",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "perforación",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "perfusión",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "perineo",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "peritoneo",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "permeabilidad",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "peróxido",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "pielograma intravenoso (PIV)",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "pielonefritis",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "píloro",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "pinzamiento",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "placa",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "placa beta-amiloide",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "placa de registro de imagen",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "planificación del tratamiento",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "plaquetas",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "pneumonia",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "policitemia",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "polimetil metilcrilato (PMMA)",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "polipectomía",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "pólipo",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "poroso",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "precanceroso",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "presión intracraneal (ICP)",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "proctocolectomía",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "proctoscopia",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "profilaxis del sistema nervioso central",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "prolapso rectal",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "pronóstico",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "protocolo de capa de conexión segura (SSL)",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "protón",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "Prueba de estrés",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "prueba de estrés cardíaco con ejercicio",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "prueba de Papanicolaou",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "prueba de sangre oculta en materia fecal (FOBT)",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "prueba inmunohistoquímica de materia fecal (FIT)",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "puerto implantable",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "puerto peritoneal",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "puerto subcutáneo",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "pulmón",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "pulmonar",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "punción lumbar",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "quistes",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "radiación",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "radiación gamma",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "radioactivo",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "radiocirugía estereotáctica",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "radiofármaco",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "radioinmunoterapia",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "radioiodo I-131",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "radiólogo de intervención",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "radioncología",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "radioncólogo",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "radionucleido",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "radiopaco",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "radiosonda",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "radioterapeuta",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "radioterapia con yodo I-131",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "radioterapia conformacional",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "radioterapia conformacional tridimensional (3D-CRT)",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "radioterapia estereotáctica",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "radioterapia interna",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "radón",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "rayos gamma",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "rayos X",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "recto",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "red privada virtual (VPN)",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "reestenosis",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "reflujo gastroesofágico (GERD)",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "registros médicos electrónicos (EMR)",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "regurgitación",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "remoción de venas",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "reproductor",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "resección abdominoperineal",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "resección endoscópica de la mucosa",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "resección parcial del intestino",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "respiratorio",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "resultado de examen falso negativo",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "resultado falso positivo",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "riñón",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "Rituximab®",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "RMN endorrectal",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "salpingo-ooforectomía",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "sangrado de várices",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "sarcoma",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "score de calcio",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "sedación profunda",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "sedación, minima y moderada",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "sedante",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "seno paranasal (senos paranasales)",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "senos paranasales",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "sífilis",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "sigmoidoscopia",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "sigmoidoscopio",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "simulación",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "sincrotrón",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "síndrome de Budd-Chiari",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "síndrome de Cowden",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "síndrome de Guillain-Barre",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "síndrome de Li-Fraumeni",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "síndrome del intestino irritable",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "síndrome postembolización",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "sinusitis",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "sistema biliar",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "sistema de RMN de calibre corto",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "sistema digestivo",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "sistema hepatobiliar",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "sistema linfático",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "solución salina",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "sonda",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "sonicación",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "sonografía",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "sonografista",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "sonohisterografía",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "soplo",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "stent injerto",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "stent liberador de drogas",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "sulfato de bario",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "tallo cerebral",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "tasa metabólica",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "technecio-99m",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "tecnólogo",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "tensor de difusión de imágenes (DTI)",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "terapia adyuvante",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "terapia anticoagulante",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "terapia biológica",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "Terapia con anticuerpos monoclonales",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "terapia con radiación",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "terapia con rayos X",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "terapia de campo involucrado",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "terapia de compresión",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "terapia de haz externo",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "terapia dirigida",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "terapia genética",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "terapia intraperitoneal",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "terapia respiratoria",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "terapia trombolítica",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "testículo",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "torácico",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "trabajadores sociales",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "tracto biliar",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "tracto digestivo",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "transabdominal",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "transductor",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "transrectal",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "transvaginal",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "tráquea",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "trasplante",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "trasplante de células madre",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "trastorno de las articulaciones temporomandibulares",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "trastorno del sangrado",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "trastornos convulsivos",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "tratamiento definitivo",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "tratamiento neoadyuvante",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "tratamiento paliativo",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "tratamientos endoscópicos",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "tratamientos neuroendovasculares",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "trocar",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "tromboflebitis",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "trombólisis",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "trombólisis con asistencia por catéter",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "trombosis",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "trombosis de vena profunda",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "trompas de Falopio",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "tuberculosis",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "tubos bronquiales",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "tumor metastásico",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "tumor primario",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "úlceras (de la piel)",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "úlceras (del estómago)",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "unidad de cuidados intensivos neonatales (NICU)",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "unidades de radiación",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "unión gastroesofágica",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "uréter",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "uretra",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "urinario",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "urólogo",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "urticaria",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "uterino",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "útero",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "vagina",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "várices",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "varicocele",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "vasoespasmo",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "vejiga",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "vena",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "vena cava inferior",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "vena cava superior",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "vena hepática",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "vena porta",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "vena safena magna",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "vena yugular interna",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "venas varicosas",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "venograma",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "ventrículos",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "vértebra",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "vértebras",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "verterbroplastia",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "vesicouretral",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "vesícula biliar",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "virus de la inmunodeficiencia humana (VIH)",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "virus del papiloma humano (HPV)",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "vista lateral",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "warfarina",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "yodo",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "yodo radiactivo I-131",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    },
+    {
+      "term": "Zevalin®",
+      "priority": 3,
+      "enabled": true,
+      "source": "radiologyinfo"
+    }
+  ]
+}

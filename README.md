@@ -1,4 +1,4 @@
-﻿# Estudios Radiológicos
+# Estudios Radiológicos
 
 **Estudios Radiológicos** es una aplicación web autocontenida para convertir notas
 de voz y archivos de audio en texto, con especial atención al vocabulario de
@@ -62,8 +62,9 @@ de voz y archivos de audio en texto, con especial atención al vocabulario de
   transcribir.
 - Selector de idioma con **español por defecto** y detección automática entre
   otras opciones.
-- Prompt inicial con vocabulario clínico de mamografía y posibilidad de añadir
-  `hotwords` propios.
+- **Glosario fijo versionado** (`terminology.json`) con más de 800 términos
+  radiológicos y de mama: alimenta el prompt y las `hotwords`, y se puede ampliar
+  editando el archivo.
 - Texto visible en pantalla, con **copiar al portapapeles** y **descarga .txt**.
 - Barra de progreso de subida y estado indeterminado durante la transcripción.
 - Mensajes de error claros para archivo vacío, dañado, demasiado grande, sin voz
@@ -89,7 +90,7 @@ Archivo de WhatsApp (OGG/Opus, M4A, ...)
 [3] Comprobación de silencio digital + VAD de Whisper
         │
         ▼
-[4] faster-whisper (modelo configurable, prompt clínico en español)
+[4] faster-whisper (modelo configurable, glosario fijo en español)
         │
         ▼
 Texto en pantalla → copiar / descargar .txt
@@ -123,8 +124,9 @@ necesita mayor precisión, se puede sustituir el contenido de
 | Validación de MIME | El `Content-Type` es solo informativo. Se valida el contenido real porque el navegador puede mentir o enviar `application/octet-stream`. |
 | Límite de subida | 100 MB por defecto, configurable con `MAX_UPLOAD_MB`. |
 | Duración máxima | 30 minutos por defecto, configurable con `MAX_AUDIO_MINUTES`. |
-| Idioma por defecto | Español (`es`), que activa el prompt clínico. |
+| Idioma por defecto | Español (`es`), que activa el glosario y su prompt. |
 | Detección automática | Se ofrece `auto`; en ese modo no se impone el prompt español para no sesgar el idioma. |
+| Glosario | Fijo y versionado en `terminology.json`. El prompt y las `hotwords` se generan por prioridad y presupuesto de caracteres. |
 | Progreso | La subida muestra porcentaje real; la transcripción muestra un indicador indeterminado. No se añadió una cola con SSE porque el alcance es una sola petición. |
 | Concurrencia | La inferencia se serializa con un lock. Whisper consume mucha CPU/RAM y no conviene ejecutar varias a la vez en un equipo pequeño. |
 | Modelo | `small` por defecto: buen equilibrio entre precisión y requisitos. Se puede subir a `medium` o `large-v3`. |
@@ -140,8 +142,9 @@ necesita mayor precisión, se puede sustituir el contenido de
 ├── app/
 │   ├── __init__.py
 │   ├── audio.py            # FFprobe, FFmpeg, WAV, silencio
-│   ├── config.py           # Settings, límites, idiomas y prompt clínico
+│   ├── config.py           # Settings, límites, idiomas y rutas
 │   ├── errors.py           # Errores de dominio y mensajes en español
+│   ├── glossary.py         # Carga del glosario y construcción de prompt/hotwords
 │   ├── main.py             # FastAPI, endpoints, seguridad y limpieza
 │   └── transcriber.py      # Carga de faster-whisper y transcripción
 ├── docs/
@@ -169,6 +172,7 @@ necesita mayor precisión, se puede sustituir el contenido de
 │   ├── conftest.py
 │   ├── test_api.py
 │   ├── test_audio.py
+│   ├── test_glossary.py
 │   └── test_transcriber.py
 ├── .env.example
 ├── .gitattributes
@@ -179,7 +183,8 @@ necesita mayor precisión, se puede sustituir el contenido de
 ├── pyproject.toml
 ├── README.md
 ├── requirements-dev.txt
-└── requirements.txt
+├── requirements.txt
+└── terminology.json        # Glosario fijo editable
 ```
 
 ## Requisitos
@@ -324,8 +329,8 @@ Swagger UI funcione).
 ## Uso
 
 1. Arrastra el audio a la zona de carga o pulsa para seleccionarlo.
-2. Elige el idioma. **Español** activa el prompt clínico; `auto` deja que Whisper
-   detecte el idioma.
+2. Elige el idioma. **Español** activa el glosario de terminología; `auto` deja
+   que Whisper detecte el idioma.
 3. Pulsa **Transcribir audio**.
 4. Cuando termine, revisa el texto. Puedes **copiarlo** o **descargarlo** como
    `.txt`.
@@ -385,20 +390,67 @@ en `app/config.py`.
 | `WHISPER_PRELOAD` | `false` | Carga el modelo al arrancar en vez de en la primera petición. |
 | `WHISPER_MODEL_DIR` | `models` | Carpeta de descarga/caché del modelo. |
 | `DEFAULT_LANGUAGE` | `es` | Idioma preseleccionado en la interfaz. |
-| `WHISPER_INITIAL_PROMPT` | prompt clínico | Si se define, sustituye el prompt incluido. Vacío lo desactiva. |
-| `WHISPER_HOTWORDS` | vacío | Términos separados por comas para reforzar el reconocimiento. |
+| `GLOSSARY_FILE` | `terminology.json` | Glosario fijo que genera el prompt y las `hotwords`. |
+| `WHISPER_INITIAL_PROMPT` | no definido | Si se define, sustituye el prompt del glosario. Vacío lo desactiva. |
+| `WHISPER_HOTWORDS` | no definido | Si se define, sustituye las `hotwords` del glosario; vacío las desactiva. |
 
-### Prompt clínico y `hotwords`
+### Glosario fijo de terminología
 
-El prompt por defecto está en `app/config.py` e incluye términos como
-`mamografía`, `tomosíntesis`, `microcalcificaciones`, `BI-RADS 4A/4B/4C`,
-`carcinoma ductal in situ`, `ganglio centinela`, `HER2`, `tamoxifeno`,
-`letrozol`, `distorsión arquitectural`, etc.
+El glosario está en [`terminology.json`](terminology.json). Tiene **813
+términos** en su versión inicial:
 
-Whisper usa el prompt como **sesgo de contexto**, no como un diccionario
-obligatorio. Si tu servicio usa términos propios, añade `WHISPER_HOTWORDS` o
-sobrescribe `WHISPER_INITIAL_PROMPT`. Un prompt demasiado largo se trunca (límite
-aproximado de 224 tokens).
+- **782 términos** tomados del [Glosario de términos de RadiologyInfo.org](https://www.radiologyinfo.org/es/glossary-index?showall=true)
+  (consulta realizada el 16 de diciembre de 2026). Se usan los términos como
+  vocabulario; no se copiaron las definiciones de la fuente.
+- **31 términos manuales** de mama y radiología (BI-RADS, HER2, tomosíntesis,
+  microcalcificaciones, receptores hormonales, etc.) para cubrir vocabulario
+  frecuente que el glosario de origen no incluye.
+
+El archivo tiene esta forma:
+
+```json
+{
+  "version": 1,
+  "source": {"name": "RadiologyInfo.org", "url": "https://www.radiologyinfo.org/es/glossary-index?showall=true"},
+  "prompt": {"intro": "Transcripción de una consulta médica en español... Vocabulario: ", "max_chars": 420},
+  "hotwords": {"max_chars": 380},
+  "entries": [
+    {"term": "BI-RADS", "priority": 1, "enabled": true, "source": "manual"},
+    {"term": "mamografía", "priority": 1, "enabled": true, "source": "radiologyinfo"}
+  ]
+}
+```
+
+Cómo funciona:
+
+1. Se toman los términos con `enabled: true`, ordenados por `priority` (1 antes
+   que 2, y 2 antes que 3) y, dentro de la misma prioridad, en el orden del
+   archivo.
+2. Los primeros se añaden al **prompt inicial** hasta agotar `prompt.max_chars`.
+3. Los siguientes se añaden a **`hotwords`** hasta agotar `hotwords.max_chars`.
+4. Los presupuestos evitan superar el contexto útil de Whisper (~224 tokens); los
+   términos que no caben siguen en el archivo y pueden promoverse cuando se
+   necesiten.
+5. El prompt y las `hotwords` del glosario solo se aplican cuando el idioma es
+   **español**. Las `hotwords` configuradas por variable de entorno se aplican en
+   cualquier idioma.
+
+Para **alimentar el glosario**:
+
+1. Añade el término al **inicio** de `entries` (o muévelo allí) con
+   `"priority": 1`, por ejemplo:
+   ```json
+   {"term": "carcinoma lobulillar in situ", "priority": 1, "enabled": true, "source": "manual"}
+   ```
+2. Usa `"enabled": false` para retirar temporalmente un término sin borrarlo.
+3. Ejecuta `pytest -q` y haz `git push`; Render despliega automáticamente.
+4. Comprueba `/api/health`: el bloque `glossary` muestra el número de términos y
+   el tamaño del prompt y de las `hotwords`.
+
+> El glosario es un **sesgo de contexto**, no un diccionario obligatorio. Un
+> término añadido no garantiza su transcripción correcta; conviene validar los
+> cambios con audios reales. Si el archivo falta o es inválido, la aplicación usa
+> el prompt de respaldo de `app/config.py` y lo registra en el log.
 
 ### GPU opcional
 
@@ -469,12 +521,13 @@ Cobertura de la suite:
 - Errores de FFmpeg y del modelo.
 - Limpieza de archivos temporales después de éxito y de error.
 - Endpoint completo con un transcriptor falso (sin descargar modelos).
-- Construcción del prompt clínico y su uso solo en español.
+- Carga, prioridades, presupuesto y ampliación del glosario; uso de prompt y
+  `hotwords` solo en español; fallback ante un glosario inválido.
 
 Resultado de referencia en Windows 11, Python 3.12.14 y FFmpeg 9.1:
 
 ```text
-27 passed in 46.23s
+38 passed in 14.74s
 ```
 
 La suite no descarga modelos de Whisper: usa un doble de prueba para que CI sea
@@ -494,32 +547,31 @@ faster-whisper 1.2.1, CTranslate2 4.9.2, modelo `small` en CPU.
 | Métrica | Resultado |
 |---|---:|
 | Duración del audio | 32,51 s |
-| Tiempo de procesamiento de la API | 45,08 s |
-| Tiempo total de la solicitud E2E | 45,21 s |
+| Tiempo de procesamiento de la API | 22,03 s |
+| Tiempo total de la solicitud E2E | 22,09 s |
 | Idioma detectado / probabilidad | `es` / 1,00 |
 | Palabras de referencia | 61 |
-| WER literal | 9,84 % |
-| WER con equivalencias de formato | 1,72 % |
+| WER literal | 3,28 % |
+| WER con equivalencias de formato | 0,00 % |
 
-La transcripción fue fiel salvo un error clínicamente relevante: **`HER2` se
-transcribió como `ER2`**. Las otras diferencias fueron de formato
-(`cincuenta y cuatro` → `54`; `BI-RADS cuatro B` → `BI-RADS 4B`), no de contenido.
-El WER literal incluye esos cambios de formato; el WER normalizado los considera
-equivalentes y deja solo la sustitución de `HER2`.
+Con el glosario, la transcripción fue fiel en todo el contenido clínico. Las
+únicas diferencias fueron de formato: minúsculas al inicio, coma en lugar de punto
+y `BI-RADS cuatro B` → `BI-RADS 4B`. El WER literal incluye ese cambio de formato;
+el WER normalizado lo considera equivalente y queda en 0,00 %.
 
 Transcripción obtenida:
 
-> Paciente de 54 años. Se realiza mamografía bilateral de cribado. Se observa un
-> nódulo en el cuadrante superior externo de la mama derecha, con
-> microcalcificaciones agrupadas y distorsión arquitectural. El estudio se
-> clasifica como BI-RADS 4B. Se recomienda biopsia estereotáctica y correlación
-> con ecografía mamaria. Los receptores de estrógeno y progesterona están
-> pendientes, al igual que ER2.
+> paciente de cincuenta y cuatro años, se realiza mamografía bilateral de
+> cribado, se observa un nódulo en el cuadrante superior externo de la mama
+> derecha, con microcalcificaciones agrupadas y distorsión arquitectural. El
+> estudio se clasifica como BI-RADS 4B, se recomienda biopsia estereotáctica y
+> correlación con ecografía mamaria. Los receptores de estrógeno y progesterona
+> están pendientes, al igual que HER2.
 
-Este caso ilustra exactamente la limitación documentada: el prompt ayuda con
-`mamografía`, `tomosíntesis`, `BI-RADS` o `distorsión arquitectural`, pero no
-garantiza siglas como `HER2`. Para un uso asistencial, revisa siempre las siglas y
-los valores críticos.
+Este resultado ilustra el efecto del glosario: en la prueba previa, sin él,
+`HER2` se transcribió como `ER2`; con el glosario fijo salió correcto. No es una
+garantía: el glosario sesga el reconocimiento y debe validarse con audios reales.
+Para un uso asistencial, revisa siempre siglas y valores críticos.
 
 Además, la interfaz se probó con Playwright + Microsoft Edge: carga del OGG,
 transcripción, copia al portapapeles y descarga `.txt` funcionaron sin errores de
@@ -567,10 +619,11 @@ evaluación legal. Para pruebas, usa únicamente audios sintéticos o anonimizad
 
 Estas limitaciones son relevantes para el vocabulario de mamografía:
 
-1. **El prompt no es un diccionario.** Whisper puede ignorar términos poco
-   frecuentes o escribirlos de forma fonética. Ejemplos típicos de error:
-   `BI-RADS 4A` → `birads cuatro A` o `BI-RADS 4 a`; `HER2` → `her dos`;
-   `tamoxifeno` → `tamoxifén`; `letrozol` → `letrosol`.
+1. **El glosario no es un diccionario.** Whisper puede ignorar términos poco
+   frecuentes o escribirlos de forma fonética. El glosario reduce esos fallos,
+   pero no los elimina. Ejemplos posibles: `BI-RADS 4A` → `birads cuatro A` o
+   `BI-RADS 4 a`; `HER2` → `her dos`; `tamoxifeno` → `tamoxifén`; `letrozol` →
+   `letrosol`.
 2. **Siglas y abreviaturas.** `BI-RADS`, `HER2`, `RE`, `RP`, `CDIS`, `MHO` o
    `CC` pueden desarrollarse o separarse de forma inconsistente.
 3. **Números, unidades y rangos.** Medidas en milímetros, porcentajes,
@@ -602,7 +655,7 @@ Estas limitaciones son relevantes para el vocabulario de mamografía:
 ## Mejoras futuras
 
 - Postprocesado con un diccionario de correcciones (BI-RADS, HER2, fármacos).
-- Prompt clínico adaptado por idioma y `hotwords` gestionables desde la UI.
+- Glosario específico por idioma y edición del glosario desde la interfaz.
 - Diarización (por ejemplo, `pyannote`) y marcas de hablante.
 - Timestamps por palabra y editor de transcripción sincronizado con el audio.
 - Cola de trabajos con progreso real vía SSE/WebSocket y cancelación.
